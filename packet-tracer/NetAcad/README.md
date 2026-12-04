@@ -4,9 +4,9 @@ This folder contains the original Packet Tracer activities and reference files c
 
 ## Inventory
 
-The archive preserves 47 original study or reference files. The ZPF package adds five standard-named deliverables:
+The archive preserves 48 original study or reference files. The ZPF package adds five standard-named deliverables. The ARP exam adds one activity and one answer sheet:
 
-- 32 `.pka` guided activities.
+- 33 `.pka` guided activities.
 - 3 `.pksz` packaged activities.
 - 4 `.pkt` saved topologies.
 - 1 `.zip` archive.
@@ -56,6 +56,21 @@ The result was verified live in Packet Tracer 9.0.1. Check Results reached 100%.
 - [ZPF verified PKA](PedroFerreira_2026-10-23_Configurar-ZPF-concluido.pkt.pka)
 - [ZPF Portuguese report](PedroFerreira_2026-10-23_Configurar-ZPF-Relatorio.docx)
 
+
+## ARP exam activity
+
+The ARP exam traces broadcast discovery, MAC-address-table flooding, and the difference between local and remote ARP resolution.
+
+Key findings:
+
+- An ARP request uses destination MAC `FFFF.FFFF.FFFF` (broadcast); the reply is unicast.
+- A switch floods a broadcast to all ports except the source; it forwards a unicast only to the known port.
+- Pinging a remote host causes the PC to ARP for its default gateway, not for the remote host itself.
+- Serial WAN links do not appear in ARP tables because ARP is Ethernet-only.
+- `show mac-address-table` on a router returns no entries; routers use routing tables and ARP tables, not MAC address tables.
+
+- [ARP exam activity](Exame%20da%20Tabela%20ARP.pka)
+- [ARP exam answers](PedroFerreira_ExameARP_031226.md)
 ## Local source
 
 `D:\VSCODE_PROJECTS\SENAC_CISCO_CIBERSECURITY\Packet Tracer\NetAcad`
