@@ -10,6 +10,7 @@ This repository records my study projects from the SENAC RJ Cisco Cybersecurity 
 | [`projeto-copa-norte`](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-copa-norte) | Copa Norte LTDA | Two buildings, wired and wireless clients, DHCP, DNS, Web, WPA2, NAT/PAT, and simulated Internet. |
 | [`projeto-acl`](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-acl) | ACL studies | Numbered and named standard IPv4 ACL exercises, the extended ACL activity, the three-router activity, and the one-router comparison. |
 | [`projeto-netacad-estudos`](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-netacad-estudos) | NetAcad studies | 47 Packet Tracer activities and reference files collected during the course, plus documented firewall study exercises and a cryptography challenge. |
+| [`master` → Cyber Threat Management](https://github.com/DATAdotPDF/SENAC-CISCO/tree/master/GERENCIAMENTO%20DE%20AMEA%C3%87AS%20CIBERN%C3%89TICAS) | Cyber Threat Management | Three labs: information security policy development (ACME Healthcare case), personal code of ethical conduct, and HIPAA technical safeguards compliance recommendations. |
 
 Open the branch README before opening a `.pkt`, `.pka`, or `.pksz` file. The branch README explains the topology, addressing, configuration order, verification commands, evidence, and limits.
 
@@ -49,6 +50,10 @@ The branch keeps the standard and extended ACL activities separate. The three-ro
 
 The branch is an academic archive. It preserves source activity formats so the exercises can be reopened in Packet Tracer. New study deliverables use the `PedroFerreira_YYYY-MM-DD_Task-name` naming pattern. It is study material, not a production deployment.
 
+### Cyber Threat Management
+
+The folder lives on the `master` branch under `GERENCIAMENTO DE AMEAÇAS CIBERNÉTICAS/`. It collects written labs from the cybersecurity management module. The first lab develops an information security policy for the fictional ACME Healthcare company, covering vulnerability prioritisation, a password management policy, its step-by-step procedure, and a dissemination plan. The second lab defines a personal code of ethical conduct, covering utilitarianist, rights, common good, and equity frameworks. The third lab maps the five HIPAA Security Rule technical safeguard standards (§ 164.312), lists their implementation specifications, recommends concrete controls for a small dental practice, and compares the HIPAA requirements with the PCI-DSS control objectives.
+
 ## Repository structure
 
 ```text
@@ -60,6 +65,8 @@ branches:
   projeto-copa-norte             Copa Norte project
   projeto-acl                    ACL project and comparison
   projeto-netacad-estudos        NetAcad study archive
+master branch:
+  GERENCIAMENTO DE AMEAÇAS CIBERNÉTICAS/   Cyber Threat Management labs
 ```
 
 ## File and branch conventions
