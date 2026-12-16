@@ -10,7 +10,7 @@ This repository records my study projects from the SENAC RJ Cisco Cybersecurity 
 | [`projeto-copa-norte`](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-copa-norte) | Copa Norte LTDA | Two buildings, wired and wireless clients, DHCP, DNS, Web, WPA2, NAT/PAT, and simulated Internet. |
 | [`projeto-acl`](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-acl) | ACL studies | Numbered and named standard IPv4 ACL exercises, the extended ACL activity, the three-router activity, and the one-router comparison. |
 | [`projeto-netacad-estudos`](https://github.com/DATAdotPDF/SENAC-CISCO/tree/projeto-netacad-estudos) | NetAcad studies | 47 Packet Tracer activities and reference files collected during the course, plus documented firewall study exercises and a cryptography challenge. |
-| [`master` → Cyber Threat Management](https://github.com/DATAdotPDF/SENAC-CISCO/tree/master/GERENCIAMENTO%20DE%20AMEA%C3%87AS%20CIBERN%C3%89TICAS) | Cyber Threat Management | Three labs: information security policy development (ACME Healthcare case), personal code of ethical conduct, and HIPAA technical safeguards compliance recommendations. |
+| [`master` → Cyber Threat Management](https://github.com/DATAdotPDF/SENAC-CISCO/tree/master) | Cyber Threat Management | Five labs: security policy (ACME Healthcare), personal ethics code, HIPAA compliance, Wireshark Telnet vs SSH, and incident response volatile data collection (Windows/Linux). |
 
 Open the branch README before opening a `.pkt`, `.pka`, or `.pksz` file. The branch README explains the topology, addressing, configuration order, verification commands, evidence, and limits.
 
@@ -52,7 +52,19 @@ The branch is an academic archive. It preserves source activity formats so the e
 
 ### Cyber Threat Management
 
-The folder lives on the `master` branch under `GERENCIAMENTO DE AMEAÇAS CIBERNÉTICAS/`. It collects written labs from the cybersecurity management module. The first lab develops an information security policy for the fictional ACME Healthcare company, covering vulnerability prioritisation, a password management policy, its step-by-step procedure, and a dissemination plan. The second lab defines a personal code of ethical conduct, covering utilitarianist, rights, common good, and equity frameworks. The third lab maps the five HIPAA Security Rule technical safeguard standards (§ 164.312), lists their implementation specifications, recommends concrete controls for a small dental practice, and compares the HIPAA requirements with the PCI-DSS control objectives.
+The folder lives on the `master` branch under `GERENCIAMENTO DE AMEAÇAS CIBERNÉTICAS/`. It collects written labs from the cybersecurity management module.
+
+**Lab 1 — Security Policy:** Develops an information security policy for the fictional ACME Healthcare company, covering vulnerability prioritisation, a password management policy, its step-by-step procedure, and a dissemination plan.
+
+**Lab 2 — Ethics Code:** Defines a personal code of ethical conduct through four frameworks — utilitarian, rights-based, common good, and equity — applied to real security scenarios.
+
+**Lab 3 — HIPAA Compliance:** Maps the five HIPAA Security Rule technical safeguard standards (§ 164.312), recommends concrete controls for a small dental practice, and compares HIPAA against PCI-DSS objectives.
+
+**Lab 4 — Wireshark (8.1.14):** Captures and compares Telnet (plaintext, credentials exposed) against SSH (encrypted) traffic using Wireshark filters and stream analysis.
+
+**Lab 5 — Incident Response:** Simulates a CSIRT first-response procedure to collect volatile system data (RAM, processes, network state, routing table, active sessions) before machine shutdown. Includes a PowerShell automation script and a real `report.txt` collected from the system, with full Linux ↔ Windows command mapping.
+
+The [master branch README](https://github.com/DATAdotPDF/SENAC-CISCO/tree/master) has the full lab index, file structure, and a skills table for each lab.
 
 ## Repository structure
 
