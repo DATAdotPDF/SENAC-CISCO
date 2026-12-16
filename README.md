@@ -101,6 +101,34 @@ Skills demonstrated: incident response, volatile data collection, Windows forens
 
 ---
 
+### Lab 6 — Attack Analysis: ANY.RUN + MITRE ATT&CK (6.3.5)
+
+**Folder:** `GERENCIAMENTO DE AMEAÇAS CIBERNÉTICAS/Lab_AnáliseAtaques.md`
+
+A CSIRT analyst receives five MD5 hashes and must classify each one as benign, suspicious, or malicious using the ANY.RUN interactive sandbox. For each confirmed malicious file, the lab extracts the process tree, network behaviour, and MITRE ATT&CK technique mapping.
+
+The lab adapts the original Linux scenario to Windows by using ANY.RUN (online malware sandbox) instead of a local VM — producing the same analytical output without the risk of executing live malware locally.
+
+Deliverables:
+- Classification table for all five MD5 hashes with verdict, filename, and malware family.
+- Process trees for three malicious samples: wireframe.exe, gh2st.exe, and file1.exe.
+- Key Findings panels (malware families, process/signature/MITRE counts) for each sample.
+- MITRE ATT&CK technique tables mapped for AsyncRAT and Redline Stealer.
+- Written reflection on the difference between digital forensics and law enforcement.
+- Technical description of Redline Stealer: capabilities, evasion techniques, and distribution methods.
+
+| Hash | Verdict | File | Malware Family |
+|---|---|---|---|
+| `2fd03624...` | Malicious | wireframe.exe | AsyncRAT — Remote Access Trojan |
+| `c419df63...` | Benign | Updreg.EXE | No threats detected |
+| `3acf52e5...` | Suspicious | BACs_Payment2847.html | Phishing (obfuscated JS) |
+| `766b7746...` | Malicious | gh2st.exe | Redline Stealer + MetaStealer |
+| `422a6ca2...` | Malicious | file1.exe | Redline Stealer |
+
+Skills demonstrated: malware analysis (dynamic sandbox), IOC classification, process tree analysis, MITRE ATT&CK framework mapping, threat intelligence, Redline Stealer and AsyncRAT behaviour, evasion technique identification (Themida, Netreactor, process masquerading).
+
+---
+
 ## Packet Tracer activities
 
 The `Packet Tracer/NetAcad/` folder contains the NetAcad guided activities completed during the course. These are `.pka` and `.pkt` files for configuring and verifying Cisco device behavior inside the simulator.
@@ -133,6 +161,7 @@ master branch
 │   ├── Lab_CódigoPessoalCondutaÉtica.md
 │   ├── Lab_MedidasSegurançaConformidadeHIPAA.md
 │   ├── Lab_ColetaInformacoesPosiIncidente.md
+│   ├── Lab_AnáliseAtaques.md
 │   ├── coleta_sistema_incidente.ps1
 │   ├── report.txt
 │   └── Docs/
@@ -152,6 +181,9 @@ master branch
 | Area | Evidence in this branch |
 |---|---|
 | **Incident Response** | Lab 5 — volatile data collection, CSIRT procedure, Windows forensics |
+| **Malware Analysis** | Lab 6 — ANY.RUN sandbox, IOC classification, process trees, AsyncRAT + Redline Stealer |
+| **MITRE ATT&CK** | Lab 6 — technique mapping for two malware families (T1059, T1055, T1555, T1005…) |
+| **Threat Intelligence** | Lab 6 — MaaS stealer identification, evasion technique analysis (Themida, Netreactor) |
 | **Security Policy** | Lab 1 — written policy, risk ranking, dissemination plan |
 | **Regulatory Compliance** | Lab 3 — HIPAA § 164.312 mapping, PCI-DSS comparison |
 | **Network Monitoring** | Lab 4 — Wireshark, Telnet vs SSH, credential exposure |
