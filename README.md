@@ -129,6 +129,20 @@ Skills demonstrated: malware analysis (dynamic sandbox), IOC classification, pro
 
 ---
 
+### Lab 7 — Incident Handling: NIST 800-61r2 Scenarios (6.4.12)
+
+**Folder:** `GERENCIAMENTO DE AMEAÇAS CIBERNÉTICAS/Lab_TratamentoIncidentes.md`
+
+Two incident response scenarios requiring the analyst to formulate the right questions at each phase of the NIST SP 800-61r2 incident lifecycle — Preparation, Detection & Analysis, Containment/Eradication/Recovery, and Post-Incident Activity.
+
+**Scenario 1 — Worm + DDoS agent (small investment firm, <100 employees):** a worm spreads through removable media and Windows open shares, installing a DDoS agent on each host. AV signatures are unavailable for hours. The team applies the Diamond Model of intrusion analysis. Questions cover: removable media policy enforcement, network segmentation, IoC-based detection before AV signatures, containment strategy without shutting down evidence, verification that all hosts are clean before reconnection, and DDoS traffic notification to upstream providers.
+
+**Scenario 2 — Unauthorised payroll access (medium hospital, 5000+ employees, distributed CSIRC + MSSP):** an unknown person accesses an unlocked workstation with the payroll system open. Questions cover: audit log granularity, physical badge and CCTV evidence, Kill Chain phase identification, VERIS database classification (Actor/Action/Asset/Attribute), MSSP alerting, forensic preservation order (RAM image vs disk image), legal notification obligations under HIPAA/LGPD, and law enforcement referral with chain-of-custody requirements.
+
+Skills demonstrated: NIST 800-61r2 lifecycle application, Diamond Model analysis, Cyber Kill Chain mapping, VERIS incident classification, physical security and IT integration, forensic evidence preservation, regulatory notification (HIPAA/LGPD), distributed CSIRC coordination, MSSP integration.
+
+---
+
 ## Packet Tracer activities
 
 The `Packet Tracer/NetAcad/` folder contains the NetAcad guided activities completed during the course. These are `.pka` and `.pkt` files for configuring and verifying Cisco device behavior inside the simulator.
@@ -162,6 +176,7 @@ master branch
 │   ├── Lab_MedidasSegurançaConformidadeHIPAA.md
 │   ├── Lab_ColetaInformacoesPosiIncidente.md
 │   ├── Lab_AnáliseAtaques.md
+│   ├── Lab_TratamentoIncidentes.md
 │   ├── coleta_sistema_incidente.ps1
 │   ├── report.txt
 │   └── Docs/
@@ -184,6 +199,7 @@ master branch
 | **Malware Analysis** | Lab 6 — ANY.RUN sandbox, IOC classification, process trees, AsyncRAT + Redline Stealer |
 | **MITRE ATT&CK** | Lab 6 — technique mapping for two malware families (T1059, T1055, T1555, T1005…) |
 | **Threat Intelligence** | Lab 6 — MaaS stealer identification, evasion technique analysis (Themida, Netreactor) |
+| **Incident Handling** | Lab 7 — NIST 800-61r2 lifecycle, Diamond Model, Kill Chain, VERIS, MSSP integration |
 | **Security Policy** | Lab 1 — written policy, risk ranking, dissemination plan |
 | **Regulatory Compliance** | Lab 3 — HIPAA § 164.312 mapping, PCI-DSS comparison |
 | **Network Monitoring** | Lab 4 — Wireshark, Telnet vs SSH, credential exposure |
